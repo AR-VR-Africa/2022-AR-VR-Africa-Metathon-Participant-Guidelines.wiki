@@ -3,7 +3,7 @@ Congratulations! You have registered for the AR/VR Africa Metathon. We are thril
 ## Terms and Conditions
 _By participating in the AR/VR Africa Metathon, entrants agree to be bound by and are deemed to have read and understood these terms and conditions. The following are the terms upon which you may participate in the AR/VR Africa Metathon hosted by Imisi 3D and her Partners (hereafter Imisi 3D)._
 
-## Entry Conditions of the Metathon
+## Entry Conditions of the AR/VR Africa Metathon
 1. Entry is undertaken by individuals only and no individual may enter the Metathon in their capacity as a member or director of an incorporated or unincorporated business. All entrants must be aged 18 or over.
 1. To take part in the AR/VR Africa Metathon, you must register via this [registration form](https://form.typeform.com/to/qHCfq759/).
 1. For the Hackathon, you are to create your solutions from scratch and you are not permitted to bring in pre-created assets you may need for your hack.
