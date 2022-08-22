@@ -3,15 +3,6 @@ Congratulations! You have registered for the AR/VR Africa Metathon. We are thril
 ## Terms and Conditions
 _By participating in the AR/VR Africa Metathon, entrants agree to be bound by and are deemed to have read and understood these terms and conditions. The following are the terms upon which you may participate in the AR/VR Africa Metathon hosted by Imisi 3D and her Partners (hereafter Imisi 3D)._
 
-## Structure of the AR/VR Africa Metathon
-The AR/VR Africa Metathon is a 3-component event: Training, Hackathon, and Bootcamp.
- 
-The AR/VR Africa Pre-hackathon training is a program to acquire skills or upskill in XR. Everyone who signs up will have access to curated learning resources on the Discord server and XR experts who will provide mentorship and facilitate masterclasses and workshops. In addition, trainer-led XR classes will be available from September - November 2022. Sign up for these on Discord.
-
-The AR/VR Africa Hackathon is a hybrid event. There will be a one-week online hackathon and a 48-hour in-person hackathon in 16 locations across Africa. A winner will be selected from each country. 
-
-The 1st place winners of the Hackathon will have the opportunity to participate in the AR/VR Africa Bootcamp. The Bootcamp is an intensive virtual program that will teach the winners about the whole intricacies of creating a market-ready XR product. At the end of the Bootcamp, the winners will pitch their products to potential investors.
-
 ## Entry Conditions of the Metathon
 1. Entry is undertaken by individuals only and no individual may enter the Metathon in their capacity as a member or director of an incorporated or unincorporated business. All entrants must be aged 18 or over.
 1. To take part in the AR/VR Africa Metathon, you must register via this [registration form](https://form.typeform.com/to/qHCfq759/).
