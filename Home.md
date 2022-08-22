@@ -55,37 +55,42 @@ The 1st place winners of the Hackathon will have the opportunity to participate 
 1. 1. Be Honest.
  
 ## Registration of Teams
-The hackathon requires participants to be in teams of three to five. Teams may be formed during the pre-hackathon training but, all members must be duly registered.    
-Any changes to the membership of the team over the course of the Metathon must be communicated to the Event Organiser immediately. If such changes are not communicated to the Event Organiser, each team will be regarded as consisting of the individuals inputted during the team registration for the Hackathon for purposes such as any prize money distribution to the team if it wins.
+1. The hackathon requires participants to be in teams of three to five. Teams may be formed during the pre-hackathon training but, all members must be duly registered.    
+1. Any changes to the membership of the team over the course of the Metathon must be communicated to the Event Organiser immediately. If such changes are not communicated to the Event Organiser, each team will be regarded as consisting of the individuals inputted during the team registration for the Hackathon for purposes such as any prize money distribution to the team if it wins.
 
 ## Submission and Judging of Entries for the Online Hackathon
-You will build for one of five verticals for the hackathon: Education, Health, Tourism, Social Justice, and Business Applications. You are to Imagine and conceptualise ways in which you can create solutions in these 5 areas for African communities.
-You are permitted to use whatever Language Or Platform you are comfortable with. As long as you are confident that you can come up with a working augmented, mixed or virtual reality experience by the end of the hackathon, we are fine.
-Each team of entrants will submit their entry in accordance with the requirements made known. Submissions will consist of GitHub repositories, 5-minute video demos, and an executable file in a format requested by the organisers.
+1. You will build for one of five verticals for the hackathon: Education, Health, Tourism, Social Justice, and Business Applications. You are to Imagine and conceptualise ways in which you can create solutions in these 5 areas for African communities.
+1. You are permitted to use whatever Language Or Platform you are comfortable with. As long as you are confident that you can come up with a working augmented, mixed or virtual reality experience by the end of the hackathon, we are fine.
+1. Each team of entrants will submit their entry in accordance with the requirements made known. Submissions will consist of GitHub repositories, 5-minute video demos, and an executable file in a format requested by the organisers.
 
 ## Submission and Judging of Entries for In-person Hackathon
-Each team of entrants will present their entry to the Judging Panel, other entrants and guests on the final day of the AR/VR Africa Hackathon in a presentation of no longer than five (5) minutes long followed by a Question and Answer Session no longer than two (2) minutes long.
-Selection of the winning entries for the Hackathon will be carried out by the Judging Panel. Winners will be announced at the end of the event. The Judging Panel’s decision is final and no correspondence will be attended to. The organisers reserve the right to make any necessary changes or substitutions to the Judging Panel prior to the Hackathon.
-The winning entries shall be the entries which, in the Judging Panel’s sole judgement, best meet the following criteria:
-it is feasible;
-it has the potential to solve a need or issue aligned with the hackathon themes in the current society and world;
-it exhibits creativity;
-it makes effective use of AR or VR technology; and
-it is innovative.
-If in the reasonable opinion of the Judging Panel, the entries are of insufficient number or quality, the organisers reserve the right not to make an award without liability to any entrant.
-Members of the winning teams agree to provide (or allow to be taken) a group photograph for marketing/promotional purposes of the organisers and to make themselves reasonably available for the purposes of promotion and publicity of the AR/VR Africa Metathon and AR/VR Africa for a period of twelve (12) months following the end of the Metathon, in which the winning entry is entered and at no cost to Imisi 3D other than any expenses genuinely and necessarily incurred in attending such promotion and publicity pre-agreed with Imisi 3D.
-Award of Prizes
-Prize money shall be distributed to each of the winning entrants by cheques or as the organisers deems fit.
-Where requested by the organisers, each member of the winning teams undertakes to provide progress reports detailing all progress made with the winning entries. Such progress reports shall be completed detailing progress after 3 months, 6 months and 9 months of the last day of the Metathon.
-The AR/VR Africa Bootcamp
+1. Each team of entrants will present their entry to the Judging Panel, other entrants and guests on the final day of the AR/VR Africa Hackathon in a presentation of no longer than five (5) minutes long followed by a Question and Answer Session no longer than two (2) minutes long.
+1. Selection of the winning entries for the Hackathon will be carried out by the Judging Panel. Winners will be announced at the end of the event. The Judging Panel’s decision is final and no correspondence will be attended to. The organisers reserve the right to make any necessary changes or substitutions to the Judging Panel prior to the Hackathon.
+1. The winning entries shall be the entries which, in the Judging Panel’s sole judgement, best meet the following criteria:
+> 1. it is feasible;
+> 1. it has the potential to solve a need or issue aligned with the hackathon themes in the current society and world;
+> 1. it exhibits creativity;
+> 1. it makes effective use of AR or VR technology; and
+> 1. it is innovative.
+1. If in the reasonable opinion of the Judging Panel, the entries are of insufficient number or quality, the organisers reserve the right not to make an award without liability to any entrant.
+1. Members of the winning teams agree to provide (or allow to be taken) a group photograph for marketing/promotional purposes of the organisers and to make themselves reasonably available for the purposes of promotion and publicity of the AR/VR Africa Metathon and AR/VR Africa for a period of twelve (12) months following the end of the Metathon, in which the winning entry is entered and at no cost to Imisi 3D other than any expenses genuinely and necessarily incurred in attending such promotion and publicity pre-agreed with Imisi 3D.
+
+## Award of Prizes
+1. Prize money shall be distributed to each of the winning entrants by cheques or as the organisers deems fit.
+1. Where requested by the organisers, each member of the winning teams undertakes to provide progress reports detailing all progress made with the winning entries. Such progress reports shall be completed detailing progress after 3 months, 6 months and 9 months of the last day of the Metathon.
+
+## The AR/VR Africa Bootcamp
 Following the 2022 AR/VR Africa Hackathon, 1st place winners in the different countries/country groups of the hackathon will have the opportunity to participate in the AR/VR Africa Bootcamp.
-The AR/VR Africa Bootcamp is an intensive 3-month virtual program which will support the teams to advance their solutions and create MVPs. Teams will receive financial and technical support to build out their MVPs, alongside a structured curriculum, facilitated by industry experts, based on the start-up equation.
-It will conclude with a Demo Day where teams will pitch their solutions to investors. They will represent a range of extended reality solutions spread across the 2022 verticals. After the AR/VR Africa Bootcamp, teams are expected to successfully apply for incubator and accelerator programs
-Open source and Intellectual Property Rights
-All submissions to the AR/VR Africa Metathon remain the intellectual property of the individuals or teams that developed them. By registering, consenting to the terms of the Metathon, and entering a submission, however, the Participant agrees that the organiser reserves an irrevocable, nonexclusive, royalty-free license to use, distribute to the public, and publicly display and perform a submission for a period of one year starting on the date of the announcement of contest winners as an example of work. 
-Participants can choose to open source their projects, this can be a component, a special sorting algorithm or even the entire project, to both share their hacks with the greater community and promote innovation in this space.
-Personal Data
-By entering the Metathon, entrants agree to the organisers processing their personal data provided when entrants register for their place on the Metathon, for the purposes of running the Metathon, advertising/marketing and/or advertising/marketing future Metathon opportunities to you and in the event that they are members of the winning team, entrants agree to the organisers processing their personal information for the purposes of distributing prize money.
-General Conditions
-The organisers reserve the right to cancel or temporarily suspend all or any of the components of the Metathon with no liability to any entrants or third parties.
-The organisers reserve the right to amend the terms and conditions of the Metathon prior to/during the events happening and any new terms and conditions shall be effective once uploaded to this repository.
+1. The AR/VR Africa Bootcamp is an intensive 3-month virtual program which will support the teams to advance their solutions and create MVPs. Teams will receive financial and technical support to build out their MVPs, alongside a structured curriculum, facilitated by industry experts, based on the start-up equation.
+1. It will conclude with a Demo Day where teams will pitch their solutions to investors. They will represent a range of extended reality solutions spread across the 2022 verticals. After the AR/VR Africa Bootcamp, teams are expected to successfully apply for incubator and accelerator programs
+
+## Open source and Intellectual Property Rights
+1. All submissions to the AR/VR Africa Metathon remain the intellectual property of the individuals or teams that developed them. By registering, consenting to the terms of the Metathon, and entering a submission, however, the Participant agrees that the organiser reserves an irrevocable, nonexclusive, royalty-free license to use, distribute to the public, and publicly display and perform a submission for a period of one year starting on the date of the announcement of contest winners as an example of work. 
+1. Participants can choose to open source their projects, this can be a component, a special sorting algorithm or even the entire project, to both share their hacks with the greater community and promote innovation in this space.
+
+## Personal Data
+1. By entering the Metathon, entrants agree to the organisers processing their personal data provided when entrants register for their place on the Metathon, for the purposes of running the Metathon, advertising/marketing and/or advertising/marketing future Metathon opportunities to you and in the event that they are members of the winning team, entrants agree to the organisers processing their personal information for the purposes of distributing prize money.
+
+## General Conditions
+1. The organisers reserve the right to cancel or temporarily suspend all or any of the components of the Metathon with no liability to any entrants or third parties.
+1. The organisers reserve the right to amend the terms and conditions of the Metathon prior to/during the events happening and any new terms and conditions shall be effective once uploaded to this repository.
