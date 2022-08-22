@@ -45,14 +45,14 @@ The 1st place winners of the Hackathon will have the opportunity to participate 
 1. Do not promote any crypto project on the platform.
 1. Do not share any sexually suggestive or explicit content on any of the learning platforms. This includes adult content in avatars, server banners, server icons, invite splashes, emojis and stickers
 1. Do not share content that glorifies or promotes suicide or self-harm. Self-harm threats used as a form of emotional manipulation or coercion are also prohibited.
-1. 1. Do not share real media depicting gore, excessive violence, or animal harm, especially with the intention to harass or shock others.
-1. 1. Do not share content that violates anyone's intellectual property or other rights.
-1. 1. Do not share false or misleading information (otherwise known as misinformation). Content that is false, misleading, and can lead to a significant risk of physical or societal harm may not be shared on the platform. We may remove content if we reasonably believe its spread could result in damage to physical infrastructure, injury of others, obstruction of participation in civic processes, or the endangerment of public health.
-1. 1. Do not coordinate or participate in malicious impersonation of an individual or an organization. Satire and parody are okay.
-1. 1. Do not engage in activities intended to cause damage or gain unauthorized access to another user's account, network, or system. This includes impersonating Discord staff, distributing malware, authentication token theft, phishing, DDOS, and other hacking or social engineering techniques.
-1. 1. Do not distribute or provide access to content involving the hacking, cracking, or distribution of stolen goods, pirated content, or accounts. This includes sharing or selling game cheats or hacks.
-1. 1. The forum will not be a platform for any form of political engagement.
-1. 1. Be Honest.
+1. Do not share real media depicting gore, excessive violence, or animal harm, especially with the intention to harass or shock others.
+1. Do not share content that violates anyone's intellectual property or other rights.
+1. Do not share false or misleading information (otherwise known as misinformation). Content that is false, misleading, and can lead to a significant risk of physical or societal harm may not be shared on the platform. We may remove content if we reasonably believe its spread could result in damage to physical infrastructure, injury of others, obstruction of participation in civic processes, or the endangerment of public health.
+1. Do not coordinate or participate in malicious impersonation of an individual or an organization. Satire and parody are okay.
+1. Do not engage in activities intended to cause damage or gain unauthorized access to another user's account, network, or system. This includes impersonating Discord staff, distributing malware, authentication token theft, phishing, DDOS, and other hacking or social engineering techniques.
+1. Do not distribute or provide access to content involving the hacking, cracking, or distribution of stolen goods, pirated content, or accounts. This includes sharing or selling game cheats or hacks.
+1. The forum will not be a platform for any form of political engagement.
+1. Be Honest.
  
 ## Registration of Teams
 1. The hackathon requires participants to be in teams of three to five. Teams may be formed during the pre-hackathon training but, all members must be duly registered.    
@@ -67,11 +67,11 @@ The 1st place winners of the Hackathon will have the opportunity to participate 
 1. Each team of entrants will present their entry to the Judging Panel, other entrants and guests on the final day of the AR/VR Africa Hackathon in a presentation of no longer than five (5) minutes long followed by a Question and Answer Session no longer than two (2) minutes long.
 1. Selection of the winning entries for the Hackathon will be carried out by the Judging Panel. Winners will be announced at the end of the event. The Judging Panel’s decision is final and no correspondence will be attended to. The organisers reserve the right to make any necessary changes or substitutions to the Judging Panel prior to the Hackathon.
 1. The winning entries shall be the entries which, in the Judging Panel’s sole judgement, best meet the following criteria:
-> 1. it is feasible;
-> 1. it has the potential to solve a need or issue aligned with the hackathon themes in the current society and world;
-> 1. it exhibits creativity;
-> 1. it makes effective use of AR or VR technology; and
-> 1. it is innovative.
+    1. it is feasible;
+    1. it has the potential to solve a need or issue aligned with the hackathon themes in the current society and world;
+    1. it exhibits creativity;
+    1. it makes effective use of AR or VR technology; and
+    1. it is innovative.
 1. If in the reasonable opinion of the Judging Panel, the entries are of insufficient number or quality, the organisers reserve the right not to make an award without liability to any entrant.
 1. Members of the winning teams agree to provide (or allow to be taken) a group photograph for marketing/promotional purposes of the organisers and to make themselves reasonably available for the purposes of promotion and publicity of the AR/VR Africa Metathon and AR/VR Africa for a period of twelve (12) months following the end of the Metathon, in which the winning entry is entered and at no cost to Imisi 3D other than any expenses genuinely and necessarily incurred in attending such promotion and publicity pre-agreed with Imisi 3D.
 
