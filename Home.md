@@ -59,7 +59,7 @@ The 1st place winners of the Hackathon will have the opportunity to participate 
 1. Any changes to the membership of the team over the course of the Metathon must be communicated to the Event Organiser immediately. If such changes are not communicated to the Event Organiser, each team will be regarded as consisting of the individuals inputted during the team registration for the Hackathon for purposes such as any prize money distribution to the team if it wins.
 
 ## Submission and Judging of Entries for the Online Hackathon
-1. You will build for one of five verticals for the hackathon: Education, Health, Tourism, Social Justice, and Business Applications. You are to Imagine and conceptualise ways in which you can create solutions in these 5 areas for African communities.
+1. You will build for one of five verticals for the hackathon: Education, Health, Tourism, Social Justice, and Business Applications. You are to imagine and conceptualise ways in which you can create solutions in these 5 areas for African communities.
 1. You are permitted to use whatever Language Or Platform you are comfortable with. As long as you are confident that you can come up with a working augmented, mixed or virtual reality experience by the end of the hackathon, we are fine.
 1. Each team of entrants will submit their entry in accordance with the requirements made known. Submissions will consist of GitHub repositories, 5-minute video demos, and an executable file in a format requested by the organisers.
 
