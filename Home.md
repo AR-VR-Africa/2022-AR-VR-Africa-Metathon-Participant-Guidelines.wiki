@@ -16,35 +16,35 @@ The 1st place winners of the Hackathon will have the opportunity to participate 
 1. By registering for and participating in the Metathon, the entrants warrant that they have complied with these conditions:
     1. That they consent to their name, image, likeness, photograph, video, hometown, description of their entry and biography being used by the Metathon organisers on their websites, in promotional material, and in any publicity accompanying or resulting from the Metathon including but not limited to any press articles, blogs or articles on social media pages;
     1. That their entry is original, the entry and resources used to create the entry are solely that of the entrant(s) submitting them and the entrant(s) owns any Intellectual Property Rights in the entry or has all necessary rights or licences to use them and submit the entry in the Metathon and that their entry does not infringe any Intellectual Property Rights of any third party and that any current employer and/or learning institution which the entrant is employed by or enrolled with would have no claim to the entry developed and submitted.
- 1. That they shall indemnify the Metathon organisers against all claims, demands, actions, costs, expenses (including but not limited to legal costs and disbursements on a solicitor and client basis), losses and damages arising from or incurred by reason of any infringement or alleged infringement (including but not limited to the defence of such alleged infringement) of any Intellectual Property Rights in respect of the entry or otherwise in respect to their entry, creation of the entry, participation of the entry in the Metathons or use or misuse of prize money.
+    1. That they shall indemnify the Metathon organisers against all claims, demands, actions, costs, expenses (including but not limited to legal costs and disbursements on a solicitor and client basis), losses and damages arising from or incurred by reason of any infringement or alleged infringement (including but not limited to the defence of such alleged infringement) of any Intellectual Property Rights in respect of the entry or otherwise in respect to their entry, creation of the entry, participation of the entry in the Metathons or use or misuse of prize money.
 1. By participating in the Metathon, you will be disclosing and demonstrating your entry to other entrants of the Metathon and the Judging Panel. You must ensure that you are comfortable sharing any information and ideas in this way.
 1. Entrants are responsible for all costs associated with their attendance at the Metathon including but not limited to transport and accommodation.
 1. The organisers reserve the right to disqualify any entrant(s) from the Metathon without liability where they:-
-1. Use the Metathon to market any goods/services they provide themselves or through a legal entity they are associated with;
-1. Act in such a way as to bring the Metathon or its organisers into disrepute in the reasonable opinion of the Event Organiser.
-1. Act in such a way as to threaten or risk the health or wellbeing of themselves or others.
-1. Infringe or fail to comply with these Terms and Conditions.
+    1. Use the Metathon to market any goods/services they provide themselves or through a legal entity they are associated with;
+    1. Act in such a way as to bring the Metathon or its organisers into disrepute in the reasonable opinion of the Event Organiser.
+    1. Act in such a way as to threaten or risk the health or wellbeing of themselves or others.
+    1. Infringe or fail to comply with these Terms and Conditions.
 1. For the avoidance of doubt, all Intellectual Property Rights in the entry shall remain vested in the entrant(s) who created them, or, in the case of Intellectual Property Rights owned by any third party or parties, such third party or parties. The organisers accept no liability for any disagreement among team members regarding ownership of any Intellectual Property Rights contained in any entry including, without limitation, the winning entry or for any inaccurate or incorrect information supplied or relied upon by any entrant during the Metathon.
 1. Entries must be presented in English or if in another language, must be accompanied by a corresponding English translation.
 1. Entries must not:
-1. Be defamatory to any person.
-1. Be obscene, offensive, hateful or inflammatory.
-1. Promote sexually explicit material, violence, or discrimination based on race, sex, religion, nationality, disability, sexual orientation, age or any other form of prejudice.
-1. Infringe any copyright, design, database right or trademark or any other Intellectual Property Rights of any other person.
-1. Be likely to deceive any person or be misrepresentative.
-1. Be made in breach of any legal duty owed to a third party, such as a contractual duty or a duty of confidence.
-1. Promote any illegal activity.
-1. Be threatening, abusive or invade another’s privacy, or cause annoyance, inconvenience or needless anxiety.
-1. Advocate, promote or assist any unlawful act such as (by way of example only) infringement of Intellectual Property Rights or computer misuse.
+    1. Be defamatory to any person.
+    1. Be obscene, offensive, hateful or inflammatory.
+    1. Promote sexually explicit material, violence, or discrimination based on race, sex, religion, nationality, disability, sexual orientation, age or any other form of prejudice.
+    1. Infringe any copyright, design, database right or trademark or any other Intellectual Property Rights of any other person.
+    1. Be likely to deceive any person or be misrepresentative.
+    1. Be made in breach of any legal duty owed to a third party, such as a contractual duty or a duty of confidence.
+    1. Promote any illegal activity.
+    1. Be threatening, abusive or invade another’s privacy, or cause annoyance, inconvenience or needless anxiety.
+    1. Advocate, promote or assist any unlawful act such as (by way of example only) infringement of Intellectual Property Rights or computer misuse.
 
 ## Conduct on the Online Platforms
-1. 1. Do not harass others, organise, promote, or participate in harassment. Disagreements happen and are normal, but making continuous, repetitive, or severe negative comments or circumventing a block or ban can cross the line into harassment and is not okay.
-1. 1. Do not organize, promote, or participate in hate speech or hateful conduct. It is unacceptable to attack a person or a community based on attributes such as their race, ethnicity, caste, nationality, sex, gender identity, gender presentation, sexual orientation, religious affiliation, age, illness, disabilities, or other protected classifications.
-1. 1. Do not make threats of violence or threaten to harm others. This includes indirect or suggestive threats, as well as sharing or threatening to share someone’s personally identifiable information (also known as doxxing).
-1. 1. Do not spam the platform nor share non-XR-related content.
-1. 1. Do not promote any crypto project on the platform.
-1. 1. Do not share any sexually suggestive or explicit content on any of the learning platforms. This includes adult content in avatars, server banners, server icons, invite splashes, emojis and stickers
-1. 1. Do not share content that glorifies or promotes suicide or self-harm. Self-harm threats used as a form of emotional manipulation or coercion are also prohibited.
+1. Do not harass others, organise, promote, or participate in harassment. Disagreements happen and are normal, but making continuous, repetitive, or severe negative comments or circumventing a block or ban can cross the line into harassment and is not okay.
+1. Do not organize, promote, or participate in hate speech or hateful conduct. It is unacceptable to attack a person or a community based on attributes such as their race, ethnicity, caste, nationality, sex, gender identity, gender presentation, sexual orientation, religious affiliation, age, illness, disabilities, or other protected classifications.
+1. Do not make threats of violence or threaten to harm others. This includes indirect or suggestive threats, as well as sharing or threatening to share someone’s personally identifiable information (also known as doxxing).
+1. Do not spam the platform nor share non-XR-related content.
+1. Do not promote any crypto project on the platform.
+1. Do not share any sexually suggestive or explicit content on any of the learning platforms. This includes adult content in avatars, server banners, server icons, invite splashes, emojis and stickers
+1. Do not share content that glorifies or promotes suicide or self-harm. Self-harm threats used as a form of emotional manipulation or coercion are also prohibited.
 1. 1. Do not share real media depicting gore, excessive violence, or animal harm, especially with the intention to harass or shock others.
 1. 1. Do not share content that violates anyone's intellectual property or other rights.
 1. 1. Do not share false or misleading information (otherwise known as misinformation). Content that is false, misleading, and can lead to a significant risk of physical or societal harm may not be shared on the platform. We may remove content if we reasonably believe its spread could result in damage to physical infrastructure, injury of others, obstruction of participation in civic processes, or the endangerment of public health.
